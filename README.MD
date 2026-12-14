@@ -62,4 +62,4 @@ Pengujian memakai anggaran tetap Rp100.000 (W = 100). Setiap ukuran n diuji 5 ka
 3. 109082500137 - Zhafif Yusuf Al-Amin
 
 
-Kelas S1IF-... · Dosen: MIH
+Kelas S1IF-13-04 · Dosen: MIH
