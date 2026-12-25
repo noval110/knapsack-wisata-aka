@@ -14,7 +14,6 @@ GITHUB_URL = "https://github.com/noval110/knapsack-wisata-aka"
 WARNA_REK = "#F97316"
 WARNA_IT = "#DB2777"
 
-# gaya
 st.markdown(
     """
 <style>
