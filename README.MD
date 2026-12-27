@@ -53,12 +53,6 @@ Pengujian memakai anggaran tetap Rp100.000 (W = 100). Setiap ukuran n diuji 5 ka
 1. **Rekomendasi Destinasi**: pilih kota, kategori, dan anggaran, lalu web menampilkan kombinasi destinasi terbaik.
 2. **Perbandingan Running Time**: atur jumlah destinasi (n) dan anggaran, lalu lihat grafik perbandingan kedua versi secara langsung.
 
-## Cara Menjalankan
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## Anggota Kelompok
 
@@ -66,6 +60,3 @@ streamlit run app.py
 1. 109082500100 - Akhmad Noval Annur
 2. 109082500219 - Satriya Wahyu Prakoso
 3. 109082500137 - Zhafif Yusuf Al-Amin
-
-
-Kelas S1IF-13-04 · Dosen: MIH
